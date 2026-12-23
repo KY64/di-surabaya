@@ -1,0 +1,72 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),1,Kejawan Putih Tambak,True,Terminus,Outbound,Kejawan Putih Tambak,-7.276451,112.80218,
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),2,PENS,False,Transit Stop,Outbound,PENS A,-7.27576,112.79339,
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),3,ITS,False,Transit Stop,Outbound,ITS,-7.2795197,112.7900028,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),4,Manyar Kerta Adi,False,Transit Stop,Outbound,Manyar Kerta Adi,-7.28057,112.78231,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),5,Klampis,False,Transit Stop,Outbound,Klampis,-7.280727,112.774958,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),6,Gramedia,False,One-way Stop,Outbound,Gramedia,-7.27971,112.76358,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),7,Kertajaya,False,Transit Stop,Outbound,Kertajaya A,-7.2790633,112.7593974,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),8,Gubeng Airlangga,False,Transit Stop,Outbound,Gubeng Airlangga,-7.27345,112.75623,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),9,Lapangan Hockey,False,Transit Stop,Outbound,Lapangan Hockey,-7.26751,112.75645,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),10,SMAN 4,False,Transit Stop,Outbound,SMA Negeri 4,-7.2654612,112.7554702,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),11,Pemuda,False,Transit Stop,Outbound,Pemuda,-7.26527,112.74767,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),12,Pangsud,False,Transit Stop,Outbound,Pangsud,-7.26634,112.74505,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),13,Sonokembang,False,Transit Stop,Outbound,Sono Kembang,-7.269589,112.743836,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),14,Urip Sumoharjo,False,Transit Stop,Outbound,Urip Sumoharjo 2,-7.27405,112.74215,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),15,Pandegiling,False,Transit Stop,Outbound,Pandegiling 2,-7.27796,112.74131,Southbound leg toward UNESA
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),16,Santa Maria,False,Transit Stop,Outbound,Santa Maria,-7.28356,112.7403,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),17,Bengawan,False,One-way Stop,Outbound,Bengawan 1,-7.28983,112.73806,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),18,Kutai,False,One-way Stop,Outbound,Kutai 1,-7.29125,112.73463,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),19,KPU,False,Transit Stop,Outbound,KPU,-7.29264,112.72883,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),20,Mayjend Sungkono,False,Transit Stop,Outbound,Mayjend Sungkono,-7.29202,112.72097,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),21,Darmo Park A,False,Transit Stop,Outbound,Darmo Park A,-7.29167,112.71745,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),22,Taman Makam Pahlawan,False,Transit Stop,Outbound,Taman Makam Pahlawan A,-7.28974,112.7111,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),23,Putat Gede,False,Transit Stop,Outbound,Putat Gede A,-7.28603,112.69886,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),24,Pradah Kali Kendal,False,One-way Stop,Outbound,Pradah Kali Kendal A,-7.28443,112.69219,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),25,Patung Kuda,False,One-way Stop,Outbound,Patung Kuda 1,-7.28303,112.68629,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),26,Jono Soewojo 2,False,Transit Stop,Outbound,Jono Soewojo 2,-7.28486,112.68141,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),27,Graha Family Barat,False,Transit Stop,Outbound,PTC B,-7.28882,112.67766,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),28,Graha Family,False,Transit Stop,Outbound,Graha Familly B,-7.29266,112.67609,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),29,Bundaran UNESA,False,Transit Stop,Outbound,Bundaran UNESA,-7.2981,112.67569,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Outbound (Kejawan Putih Tambak -> UNESA),30,UNESA,True,Terminus,Outbound,UNESA,-7.2983343,112.6753578,
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),31,UNESA,True,Terminus,Inbound,UNESA,-7.2983343,112.6753578,
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),32,Bukit Darmo Boulevard,False,Transit Stop,Inbound,Graha Familly A,-7.29248,112.67576,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),33,PTC,False,Transit Stop,Inbound,PTC A,-7.28831,112.67722,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),34,Jono Soewojo 1,False,Transit Stop,Inbound,Jono Soewojo 1,-7.2845,112.6814,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),35,Patung Kuda,False,One-way Stop,Inbound,Patung Kuda 2,-7.28189,112.68534,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),36,Darmo Permai,False,One-way Stop,Inbound,Pradah Kali Kendal B,-7.28423,112.69242,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),37,Putat Gede,False,Transit Stop,Inbound,Putat Gede B,-7.28575,112.6987,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),38,Taman Makam Pahlawan,False,Transit Stop,Inbound,Taman Makam Pahlawan 2,-7.28854,112.70832,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),39,PNR Mayjend,False,Transit Stop,Inbound,Park and Ride Mayjen Sungkono,-7.29085,112.71518,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),40,Darmo Park B,False,Transit Stop,Inbound,Darmo Park 1,-7.2913882,112.7175366,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),41,Gedung Juang 45,False,Transit Stop,Inbound,Gedung Juang 45,-7.29178,112.72124,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),42,Adityawarman,False,Transit Stop,Inbound,Aditya Warman,-7.29333,112.73058,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),43,Kutai,False,One-way Stop,Inbound,Kutai 2,-7.29116,112.73451,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),44,Bengawan,False,One-way Stop,Inbound,Bengawan 2,-7.28971,112.73813,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),45,RS Darmo,False,Transit Stop,Inbound,Rumah Sakit Darmo,-7.2870441,112.7393758,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),46,Gozco,False,Transit Stop,Inbound,Gozco,-7.28391,112.73996,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),47,Pandegiling,False,Transit Stop,Inbound,Pandegiling,-7.27784,112.74108,Northbound leg toward Kejawan Putih Tambak
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),48,Urip Sumoharjo,False,Transit Stop,Inbound,Urip Sumoharjo 1,-7.27401,112.74194,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),49,Basuki Rahmat,False,Transit Stop,Inbound,Basra,-7.27178,112.74156,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),50,Kaliasin,False,Transit Stop,Inbound,Kaliasin,-7.264812,112.740923,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),51,Embong Malang,False,Transit Stop,Inbound,Surabaya Embong Malang,-7.26044,112.73749,Westbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),52,Sindoro,False,Transit Stop,Inbound,Sindoro A,-7.25753,112.73349,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),53,SMPN 3,False,Transit Stop,Inbound,SMPN 3,-7.25595,112.73602,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),54,Siola,False,Transit Stop,Inbound,Siola,-7.2575,112.738,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),55,Tunjungan,False,Transit Stop,Inbound,Tunjungan,-7.2597853,112.7392414,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),56,Simpang Dukuh,False,Transit Stop,Inbound,Simpang Dukuh,-7.2629239,112.7418576,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),57,Gubernur Suryo,False,Transit Stop,Inbound,Gubernur Suryo,-7.2637315,112.7440154,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),58,Balai Kota,False,Transit Stop,Inbound,Balai Kota A,-7.26095,112.74786,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),59,Slamet/Grand City,False,Transit Stop,Inbound,Slamet,-7.26282,112.75034,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),60,Moestopo,False,Transit Stop,Inbound,Moestopo,-7.26441,112.75414,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),61,RSUD Soetomo,False,Transit Stop,Inbound,RSUD Dr Soetomo,-7.26928,112.75655,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),62,UNAIR Kampus B,False,Transit Stop,Inbound,UNAIR Kampus B,-7.27365,112.7564,Southbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),63,Kertajaya,False,Transit Stop,Inbound,Kertajaya B,-7.27872,112.75941,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),64,Samsat Manyar,False,Transit Stop,Inbound,Samsat Manyar,-7.27948,112.76401,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),65,KONI,False,Transit Stop,Inbound,Koni,-7.28039,112.77687,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),66,Kertajaya Indah,False,Transit Stop,Inbound,Kertajaya Indah,-7.28031,112.78198,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),67,Bundaran ITS,False,Transit Stop,Inbound,Bundaran ITS,-7.279232,112.7897788,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),68,PENS,False,Transit Stop,Inbound,PENS B,-7.27561,112.79318,Northbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),69,Laguna,False,One-way Stop,Inbound,Laguna,-7.27521,112.80111,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),70,PCM,False,One-way Stop,Inbound,PCM,-7.27722,112.80557,Eastbound
+Suroboyo Bus,R2,Kejawan Putih Tambak - UNESA p.p.,Return (UNESA -> Kejawan Putih Tambak),71,Kejawan Putih Tambak,True,Terminus,Inbound,Kejawan Putih Tambak,-7.276451,112.80218,

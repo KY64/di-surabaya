@@ -1,0 +1,60 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),1,Terminal Bratang,True,Terminus,Outbound,Terminal Bratang,-7.2987679,112.7611573,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),2,Simpang Barata Jaya 1,False,One-way Stop,Outbound,Simpang Barata Jaya 1,-7.29964,112.75966,Loop
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),3,Simpang Barata Jaya 2,False,One-way Stop,Outbound,Simpang Barata Jaya 2,-7.30318,112.75921,Loop
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),4,Hotel Narita Barata Jaya,False,One-way Stop,Outbound,Hotel Narita Barata Jaya,-7.3052,112.76034,Loop
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),5,Nginden,False,Transit Stop,Outbound,Nginden A,-7.30464,112.76201,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),6,Nginden Kota,False,One-way Stop,Outbound,Nginden Kota A,-7.30133,112.76196,Loop
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),7,Taman Flora,False,Transit Stop,Outbound,Taman Flora A,-7.29524,112.76214,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),8,Manyar 2,False,Two-way Stop,Outbound,Manyar 2A,-7.29214,112.76242,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),9,Manyar Medical Center,False,Two-way Stop,Outbound,Manyar Medical Centre A,-7.28992,112.76275,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),10,Menur,False,Transit Stop,Outbound,Menur A,-7.28674,112.7631,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),11,Menur,False,Transit Stop,Outbound,Menur B,-7.28684,112.76335,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),12,STIESIA,False,Transit Stop,Outbound,STIESIA A,-7.28878,112.76742,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),13,Manyar Indah,False,Two-way Stop,Outbound,Manyar Indah A,-7.28954,112.77174,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),14,Narotama,False,Transit Stop,Outbound,Narotama A,-7.28953,112.77623,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),15,ITATS 2,False,Transit Stop,Outbound,Puskesmas Klampis Ngasem,-7.2895,112.77863,ITATS 2 direction is inbound to Terminal Bratang while Puskesmas Klampis Ngasem is outbound
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),16,SMPN 19,False,Transit Stop,Outbound,SMPN 19,-7.28864,112.78055,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),17,Kopertis,False,Transit Stop,Outbound,Kopertis,-7.28851,112.78081,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),18,Convention Hall ARH,False,Transit Stop,Outbound,Convention Hall ARH,-7.28959,112.78413,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),19,Apartemen Puncak Kertajaya,False,Two-way Stop,Outbound,Apartemen Puncak Kertajaya A,-7.28807,112.78747,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),20,ITS,False,Transit Stop,Outbound,ITS,-7.2795197,112.7900028,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),21,Bundaran ITS,False,Transit Stop,Outbound,Bundaran ITS,-7.279232,112.7897788,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),22,PENS,False,Transit Stop,Outbound,PENS B,-7.27561,112.79318,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),23,Wisma Permai,False,Two-way Stop,Outbound,Wisma Permai A,-7.27342,112.79756,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),24,Sutorejo Indah,False,Two-way Stop,Outbound,Sutorejo Indah A,-7.26903,112.79642,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),25,Mulyosari Mapan,False,Two-way Stop,Outbound,Mulyosari Mapan A,-7.2656,112.79582,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),26,Universitas Widya Kartika,False,Two-way Stop,Outbound,Universitas Widya Kartika A,-7.26014,112.79535,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),27,Kenpark,False,Transit Stop,Outbound,Kenjeran Park,-7.25254,112.79586,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),28,Kelurahan Sukolilo Baru,False,One-way Stop,Outbound,Kantor Kelurahan Sukolilo Baru A,-7.24259,112.79795,Northbound
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),29,Sukolilo Lor,False,One-way Stop,Outbound,Sukolilo Lor,-7.24075,112.79625,Northbound
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),30,THP Kenjeran,False,One-way Stop,Outbound,THP Kenjeran,-7.23798,112.79532,Northbound
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),31,THP Kenjeran Utara,False,Two-way Stop,Outbound,THP Kenjeran Utara A,-7.2347,112.79464,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),32,Kejawan Lor,False,Two-way Stop,Outbound,Kejawan Lor A,-7.2313,112.79298,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),33,Pantai Batu-Batu Kenjeran,False,Two-way Stop,Outbound,Pantai Batu Batu Kenjeran A,-7.22771,112.79136,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Outbound (Terminal Bratang -> Terminal Bulak),34,Terminal Bulak,True,Terminus,Outbound,Bulak,-7.22652,112.78671,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),35,Terminal Bulak,True,Terminus,Inbound,Bulak,-7.22652,112.78671,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),36,Pantai Batu-Batu Kenjeran,False,Two-way Stop,Inbound,Pantai Batu Batu Kenjeran B,-7.22769,112.7915,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),37,Kejawan Lor,False,Two-way Stop,Inbound,Kejawan Lor B,-7.23124,112.79301,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),38,THP Kenjeran Utara,False,Two-way Stop,Inbound,THP Kenjeran Utara B,-7.23455,112.79471,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),39,SD Muhammadiyah 9,False,One-way Stop,Inbound,SD Muhammadiyah 9,-7.24113,112.79785,Southbound
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),40,Kenpark,False,Transit Stop,Inbound,Kenjeran Park,-7.25254,112.79586,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),41,Universitas Widya Kartika,False,Two-way Stop,Inbound,Universitas Widya Kartika B,-7.2604,112.79552,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),42,Mulyosari Mapan,False,Two-way Stop,Inbound,Mulyosari Mapan B,-7.26581,112.79602,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),43,Sutorejo Indah,False,Two-way Stop,Inbound,Sutorejo Indah B,-7.26913,112.79657,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),44,Wisma Permai,False,Two-way Stop,Inbound,Wisma Permai B,-7.27331,112.79767,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),45,PENS,False,Transit Stop,Inbound,PENS A,-7.27576,112.79339,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),46,ITS,False,Transit Stop,Inbound,ITS,-7.2795197,112.7900028,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),47,Apartemen Puncak Kertajaya,False,Two-way Stop,Inbound,Apartemen Puncak Kertajaya B,-7.28898,112.78757,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),48,UNIPRA,False,Transit Stop,Inbound,Unipra,-7.28972,112.78406,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),49,UKDC,False,Transit Stop,Inbound,UKDC,-7.29157,112.78083,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),50,ITATS,False,Transit Stop,Inbound,ITATS,-7.2914,112.7805,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),51,ITATS 2,False,One-way Stop,Inbound,ITATS 2,-7.28982,112.77933,One-way stop
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),52,Narotama,False,Transit Stop,Inbound,Narotama B,-7.28988,112.77644,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),53,Manyar Indah,False,Two-way Stop,Inbound,Manyar Indah B,-7.28965,112.77172,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),54,STIESIA,False,Transit Stop,Inbound,STIESIA B,-7.28876,112.76713,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),55,Manyar Medical Center,False,Two-way Stop,Inbound,Manyar Medical Centre B,-7.28947,112.76314,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),56,Manyar 2,False,Two-way Stop,Inbound,Manyar 2B,-7.29177,112.76276,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),57,Taman Flora,False,Transit Stop,Inbound,Taman Flora B,-7.29532,112.76243,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),58,Manyar,False,Transit Stop,Inbound,Manyar,-7.2991121,112.7619937,
+Feeder Wirawiri,11,Terminal Bratang - Terminal Bulak p.p.,Return (Terminal Bulak -> Terminal Bratang),59,Terminal Bratang,True,Terminus,Inbound,Terminal Bratang,-7.2987679,112.7611573,

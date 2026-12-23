@@ -1,0 +1,10 @@
+        <header class="site-header">
+            <div class="logo">
+                {% if isHomepage %}<h1 class="site-title">di<br>surabaya.</h1>{% else %}<p class="site-title">di<br>surabaya.</p>{% endif %}
+                <p class="logo-tagline">Panduan Kota Pahlawan</p>
+                <p class="officiality-note">Situs ini <strong>bukan resmi milik pemerintah</strong> melainkan inisiatif individu yang kesulitan mencari informasi resmi pemerintah yang tersebar di beberapa situs dan "tersembunyi" di halaman situs resmi.</p>
+            </div>
+            <a href="{{ logoHref }}" class="masthead-logo" aria-label="{{ logoLabel }}">
+                <img src="{{ assetBase }}assets/logo.svg" alt="Logo di Surabaya" class="site-logo" width="148" height="120">
+            </a>
+        </header>

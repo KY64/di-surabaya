@@ -8,6 +8,7 @@ project.lock.json
 nupkg/
 *.env
 src/Web/index.html
+src/Web/suroboyo-bus-feeder.html
 
 !.env.example
 
@@ -44,3 +45,8 @@ msbuild.wrn
 
 # Visual Studio 2015
 .vs/
+
+src/Web/suroboyo-bus-feeder/
+src/Web/sitemap.xml
+
+src/Web/routes.json

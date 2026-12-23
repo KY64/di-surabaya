@@ -1,0 +1,86 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),1,Terminal Bratang,True,Terminus,Outbound,Terminal Bratang,-7.2987679,112.7611573,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),2,Ruko Barata Jaya,False,Transit Stop,Outbound,Ruko Barata Jaya,-7.29842,112.75969,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),3,Pegadaian Bratang Binangun,False,Transit Stop,Outbound,Pegadaian Bratang Binangun,-7.29655,112.75984,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),4,Maybank Bratang Binangun,False,Transit Stop,Outbound,Maybank Bratang Binangun,-7.2947999,112.75989,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),5,Ngagel Jaya Tengah,False,One-way Stop,Outbound,Ngagel Jaya Tengah A,-7.29215,112.75991,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),6,Ngagel Jaya Utara,False,One-way Stop,Outbound,Ngagel Jaya Utara A,-7.28991,112.7599,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),7,Kalibokor Selatan,False,One-way Stop,Outbound,Kalibokor Selatan A,-7.28748,112.76135,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),8,Menur,False,Transit Stop,Outbound,Menur A,-7.28674,112.7631,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),9,Manyar Airdas,False,One-way Stop,Outbound,Manyar Airdas A,-7.28492,112.76255,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),10,Manyar Dukuh,False,One-way Stop,Outbound,Manyar Dukuh A,-7.28295,112.76208,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),11,Manyar Sabrangan,False,One-way Stop,Outbound,Manyar Sabrangan,-7.28061,112.76213,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),12,Kertajaya,False,Transit Stop,Outbound,Kertajaya A,-7.2790633,112.7593974,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),13,Kertajaya Masjid,False,One-way Stop,Outbound,Kertajaya Masjid A,-7.27826,112.75478,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),14,Bank BTPN Kertajaya,False,One-way Stop,Outbound,Bank BTPN Kertajaya A,-7.27775,112.75188,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),15,Flores,False,One-way Stop,Outbound,Flores A,-7.27709,112.74897,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),16,Sulawesi,False,Transit Stop,Outbound,Sulawesi,-7.27676,112.74738,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),17,Sumbawa,False,Transit Stop,Outbound,Sumbawa,-7.27514,112.74644,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),18,Raya Gubeng,False,One-way Stop,Outbound,Raya Gubeng,-7.27264,112.74758,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),19,Taman Lansia,False,Transit Stop,Outbound,Taman Lansia A,-7.27086,112.74992,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),20,Ruko Gubeng,False,Transit Stop,Outbound,Ruko Gubeng A,-7.26909,112.75061,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),21,Sumatera,False,Transit Stop,Outbound,Sumatera A,-7.26759,112.75099,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),22,Monkasel,False,Transit Stop,Outbound,Monkasel,-7.26586,112.7493,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),23,Pemuda,False,Transit Stop,Outbound,Pemuda,-7.26527,112.74767,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),24,Yos Sudarso,False,Transit Stop,Outbound,Yos Sudarso,-7.2633,112.74589,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),25,Balai Kota,False,Transit Stop,Outbound,Balai Kota B,-7.26061,112.74738,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),26,Jimerto,False,Transit Stop,Outbound,Kantor Pemkot,-7.25815,112.74789,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),27,Jaksa Agung Suprapto,False,Transit Stop,Outbound,Jaksa Agung Suprapto,-7.25892,112.74654,Eastbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),28,Monumen Jenderal Sudirman,False,One-way Stop,Outbound,Monumen Jendral Sudirman,-7.26183,112.74632,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),29,Taman Prestasi,False,One-way Stop,Outbound,Taman Prestasi,-7.26239,112.74443,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),30,Gondosuli,False,One-way Stop,Outbound,Gondosuli,-7.2599,112.74302,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),31,Dispendik Jatim,False,Transit Stop,Outbound,Kantor Dinas Pendidikan,-7.25704,112.74336,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),32,Genteng Kali,False,Transit Stop,Outbound,Genteng Kali A,-7.25612,112.74156,Eastbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),33,Cak Durasim,False,Transit Stop,Outbound,Cak Durasim A,-7.256189,112.739717,Eastbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),34,MPP Siola,False,Transit Stop,Outbound,MPP Siola A,-7.25615,112.73842,Eastbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),35,Siola,False,Transit Stop,Outbound,Siola,-7.2575,112.738,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),36,Tunjungan,False,Transit Stop,Outbound,Tunjungan,-7.2597853,112.7392414,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),37,Embong Malang,False,Transit Stop,Outbound,Surabaya Embong Malang,-7.26044,112.73749,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),38,Sindoro,False,Transit Stop,Outbound,Sindoro A,-7.25753,112.73349,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),39,Blauran,False,Transit Stop,Outbound,Blauran,-7.255178,112.734052,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),40,Pirngadi A,False,One-way Stop,Outbound,Pirngadi A,-7.25287,112.7345,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),41,SMKN 7,False,One-way Stop,Outbound,SMKN 7,-7.25198,112.73175,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),42,Grha Bunda PAUD,False,One-way Stop,Outbound,Graha Bunda PAUD,-7.2512,112.73008,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),43,Semarang,False,One-way Stop,Outbound,Semarang,-7.24959,112.73112,Northbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Outbound (Terminal Bratang -> Stasiun Pasarturi),44,Stasiun Pasarturi,True,Terminus,Outbound,Stasiun Pasar Turi,-7.2488,112.73094,Train station
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),45,Stasiun Pasarturi,True,Terminus,Inbound,Stasiun Pasar Turi,-7.2488,112.73094,Train station
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),46,Raden Saleh,False,One-way Stop,Inbound,Raden Saleh,-7.25003,112.73179,Loop
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),47,SMPN 43,False,One-way Stop,Inbound,SMPN 43,-7.2510393,112.7339367,Loop
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),48,Koblen,False,One-way Stop,Inbound,Koblen,-7.25159,112.73356,Loop
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),49,Pirngadi,False,Transit Stop,Inbound,Pirngadi,-7.2525513,112.7349433,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),50,Museum Dr. Soetomo,False,Transit Stop,Inbound,Museum Dr. Soetomo,-7.25082,112.73557,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),51,Penghela,False,One-way Stop,Inbound,Penghela,-7.24909,112.73667,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),52,Monumen Resolusi Jihad,False,One-way Stop,Inbound,Monumen Resolusi Jihad,-7.25016,112.73736,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),53,Alun-Alun Contong,False,Transit Stop,Inbound,Alun-Alun Contong,-7.25185,112.73681,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),54,Gemblongan,False,One-way Stop,Inbound,Gemblongan,-7.25378,112.73686,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),55,MPP Siola,False,Transit Stop,Inbound,MPP Siola B,-7.25582,112.738,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),56,Cak Durasim,False,Transit Stop,Inbound,Cak Durasim B,-7.25591,112.73882,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),57,Genteng Kali,False,Transit Stop,Inbound,Genteng Kali B,-7.25597,112.74138,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),58,Ngemplak,False,Transit Stop,Inbound,Ngemplak,-7.25745,112.74434,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),59,Ketabang Ngemplak,False,One-way Stop,Inbound,Ketabang Ngemplak,-7.25874,112.74402,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),60,Wuni,False,One-way Stop,Inbound,Wuni,-7.26015,112.74488,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),61,Balai Kota,False,Transit Stop,Inbound,Balai Kota A,-7.26095,112.74786,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),62,Slamet/Grand City,False,Transit Stop,Inbound,Slamet,-7.26282,112.75034,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),63,Sumatera,False,Transit Stop,Inbound,Sumatera B,-7.26687,112.75141,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),64,Banda,False,Transit Stop,Inbound,Banda A,-7.26793,112.75154,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),65,Stasiun Gubeng Baru,False,Transit Stop,Inbound,Stasiun Gubeng Baru,-7.26555,112.75329,Train station
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),66,Banda,False,Transit Stop,Inbound,Banda B,-7.26804,112.75151,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),67,Ruko Gubeng,False,Transit Stop,Inbound,Ruko Gubeng B,-7.26931,112.75083,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),68,Taman Lansia,False,Transit Stop,Inbound,Taman Lansia B,-7.271,112.75049,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),69,Biliton 1,False,Transit Stop,Inbound,Biliton 1,-7.27316,112.75003,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),70,Biliton 2,False,Transit Stop,Inbound,Biliton 2,-7.27579,112.74945,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),71,Flores,False,One-way Stop,Inbound,Flores B,-7.27707,112.74964,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),72,Bank BTPN Kertajaya,False,One-way Stop,Inbound,Bank BTPN Kertajaya B,-7.27747,112.75201,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),73,Kertajaya Masjid,False,One-way Stop,Inbound,Kertajaya Masjid B,-7.27788,112.75432,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),74,Kertajaya,False,Transit Stop,Inbound,Kertajaya B,-7.27872,112.75941,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),75,Pasar Manyar,False,One-way Stop,Inbound,Pasar Manyar,-7.28089,112.76224,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),76,Manyar Dukuh,False,One-way Stop,Inbound,Manyar Dukuh B,-7.28304,112.7622,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),77,Manyar Airdas,False,One-way Stop,Inbound,Manyar Airdas B,-7.28513,112.76291,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),78,Menur,False,Transit Stop,Inbound,Menur B,-7.28684,112.76335,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),79,Kalibokor Selatan,False,One-way Stop,Inbound,Kalibokor Selatan B,-7.28758,112.76122,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),80,Ngagel Jaya Utara,False,One-way Stop,Inbound,Ngagel Jaya Utara B,-7.28984,112.76002,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),81,Ngagel Jaya Tengah,False,One-way Stop,Inbound,Ngagel Jaya Tengah B,-7.29214,112.76005,Southbound
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),82,UBAYA Ngagel,False,Transit Stop,Inbound,Ubaya Ngagel A,-7.29358,112.76112,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),83,Taman Flora,False,Transit Stop,Inbound,Taman Flora B,-7.29532,112.76243,
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),84,Manyar,False,Transit Stop,Inbound,Manyar,-7.2991121,112.7619937,Adjacent to Terminal Bratang
+Feeder Wirawiri,7,Terminal Bratang - Stasiun Pasarturi p.p.,Return (Stasiun Pasarturi -> Terminal Bratang),85,Terminal Bratang,True,Terminus,Inbound,Terminal Bratang,-7.2987679,112.7611573,Terminus (Google Maps Return alights at Manyar)

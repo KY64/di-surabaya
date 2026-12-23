@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+{% set pageTitle = "Suroboyo Bus & Feeder Wirawiri (R1, R2, R4, R5, FD 2–14) | Di Surabaya" %}
+{% set pageDescription = "Daftar rute Suroboyo Bus (R1, R2, R4, R5) dan Feeder Wirawiri (FD 2–14) di Surabaya: lihat urutan halte tiap rute, cari halte yang dilayani rute tertentu, dan unduh peta rute resmi (PDF)." %}
+{% set pageUrl = "https://di-surabaya.com/suroboyo-bus-feeder.html" %}
+{% include "_head.njk" %}
+<body>
+
+    <div class="container">
+
+{% set logoHref = "index.html" %}
+{% set logoLabel = "Kembali ke beranda" %}
+{% include "_header.njk" %}
+
+        <main class="main-content">
+
+            <section class="section bus-intro">
+                <p class="back-link-row">
+                    <a href="index.html" class="back-link"><span aria-hidden="true">←</span> Kembali ke Beranda</a>
+                </p>
+                <p class="eyebrow">Transportasi · PUB</p>
+                <h1 class="page-title">Suroboyo Bus &amp; Feeder</h1>
+                <p class="page-lede">Pilih rute untuk melihat urutan haltenya, atau cari nama halte untuk menemukan rute yang melayaninya.</p>
+                <p class="route-code-note">Kode <strong>R</strong> adalah rute Suroboyo Bus; kode angka (<strong>FD 2–14</strong>) adalah Feeder Wirawiri yang menghubungkan kawasan permukiman dengan halte transit Suroboyo Bus.</p>
+                <p class="last-updated">Terakhir diperbarui: {{ lastUpdated }}</p>
+            </section>
+
+            <section class="section" id="telusuri-rute">
+                <div class="section-header">
+                    <h2 class="section-title">Cari Halte</h2>
+                    <span class="section-tag">HALTE</span>
+                </div>
+
+                <form id="stopSearchForm" class="stop-search-form" role="search" novalidate>
+                    <div class="field stop-search-field">
+                        <label class="field-label" for="stopSearchInput">Nama halte</label>
+                        <div class="stop-search-control">
+                            <input type="text" id="stopSearchInput" class="text-input" name="stopSearch" placeholder="Contoh: Kaliasin, Tunjungan, UNESA" autocomplete="off" inputmode="search" aria-describedby="stopSearchHint">
+                            <button type="button" id="stopSearchClear" class="search-clear" hidden>Hapus</button>
+                        </div>
+                        <p class="field-hint" id="stopSearchHint">Cari berdasarkan nama halte atau nama di Google Maps. Ketuk hasil untuk membuka rute dan haltenya.</p>
+                    </div>
+                    <noscript>
+                        <p class="noscript-note">Daftar rute di bawah tetap dapat dibuka tanpa JavaScript. Pencarian halte langsung dan tampilan detail rute di halaman ini memerlukan JavaScript — setiap rute juga memiliki halamannya sendiri yang dapat dibuka dari daftar rute.</p>
+                    </noscript>
+                </form>
+
+                <div id="searchResults" class="search-results route-view" aria-live="polite" hidden>
+                    <p id="searchCount" class="search-count" role="status"></p>
+                    <ul id="searchResultList" class="search-result-list"></ul>
+                    <div id="searchEmpty" class="empty-state" hidden>
+                        <h4 class="empty-state-title">Halte tidak ditemukan</h4>
+                        <p class="empty-state-text">Tidak ada halte yang cocok dengan kata kunci itu di rute yang tersedia saat ini. Coba nama lain, atau periksa peta PDF resmi di bawah.</p>
+                    </div>
+                </div>
+
+                <div id="routeListView" class="route-list-view route-view">
+                    <h3 class="route-list-heading">Daftar Rute</h3>
+                    <div id="routeList">
+                      {% for group in routeGroups %}
+                        <h4 class="route-operator-heading">{{ group.operator }}</h4>
+                        <ul class="route-list">
+                        {% for route in group.routes %}
+                          <li>
+                            <a class="route-row" href="{{ route.url }}" data-route-code="{{ route.code }}" aria-label="Lihat rute {{ route.code }}, {{ route.name }}">
+                              <span class="route-pill pill-{{ route.code | lower }}" aria-hidden="true">{{ route.code }}</span>
+                              <span class="route-row-body">
+                                <span class="route-row-name">{{ route.name }}</span>
+                                <span class="route-row-termini">{{ route.legs[0].from }} → {{ route.legs[0].to }}</span>
+                                <span class="route-row-meta">{{ route.operator }} · {{ route.uniqueStopCount }} halte</span>
+                              </span>
+                              <span class="route-row-arrow" aria-hidden="true">→</span>
+                            </a>
+                          </li>
+                        {% endfor %}
+                        </ul>
+                      {% endfor %}
+                    </div>
+                </div>
+
+                <div id="routeDetailView" class="route-view" hidden>
+                    <div class="route-detail">
+                        <button type="button" id="backToRoutesBtn" class="back-to-routes">
+                            <span aria-hidden="true">←</span> Semua rute
+                        </button>
+                        <div class="route-detail-head">
+                            <span id="detailPill" class="route-pill" aria-hidden="true">R1</span>
+                            <div>
+                                <h3 id="detailTitle" class="route-detail-title" tabindex="-1"></h3>
+                                <p id="detailMeta" class="route-detail-meta"></p>
+                            </div>
+                        </div>
+                        <div id="directionToggle" class="direction-toggle" role="group" aria-label="Arah rute"></div>
+                        <p id="legSummary" class="leg-summary"></p>
+                        <p id="legCount" class="leg-count"></p>
+                        <ol id="stopList" class="stop-list"></ol>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="section pdf-section" id="peta-pdf">
+                <div class="section-header">
+                    <h2 class="section-title">Peta Resmi</h2>
+                    <span class="section-tag accent">PDF</span>
+                </div>
+
+                <a href="https://drive.google.com/file/d/{{BUS_MAP_FILE_ID}}/view" target="_blank" rel="noopener" class="pdf-card">
+                    <span class="pdf-card-text">
+                        <span class="pdf-card-title"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Peta Rute (PDF)</span>
+                        <span class="pdf-card-desc">Jaringan terbatas? Lihat atau unduh peta resmi Suroboyo Bus, Feeder Wirawiri, &amp; halte untuk dipakai offline.</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-right pdf-arrow" aria-hidden="true"></i>
+                </a>
+            </section>
+
+        </main>
+
+{% include "_footer.njk" %}
+
+    </div>
+
+    <script src="routes.js" defer></script>
+</body>
+</html>

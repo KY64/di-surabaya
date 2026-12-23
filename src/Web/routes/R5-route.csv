@@ -1,0 +1,68 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),1,Griya Surabaya Asri,False,One-way Stop,Outbound,Griya Surabaya Asri,-7.22456,112.6039,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),2,Puskesmas Sumberrejo,False,One-way Stop,Outbound,Puskesmas Sumberejo B,-7.22676,112.60613,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),3,Sumberrejo Makmur 2,False,One-way Stop,Outbound,Sumberejo Makmur 2B,-7.22791,112.60732,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),4,Sumberrejo Makmur 1,False,One-way Stop,Outbound,Sumberejo Makmur 1B,-7.22913,112.60856,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),5,Raya Sumberrejo,False,One-way Stop,Outbound,Raya Sumberejo B,-7.23032,112.60974,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),6,Singgapur,False,One-way Stop,Outbound,Singgapur B,-7.2325,112.60932,Southbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),7,Terminal Benowo,True,Terminus,Outbound,Terminal Benowo,-7.2355833,112.6079826,Intercity/feeder terminal
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),8,Stasiun Benowo,False,Two-way Stop,Outbound,Stasiun Benowo A,-7.23485,112.61482,Near Benowo station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),9,Kecamatan Pakal,False,Two-way Stop,Outbound,Kantor Kecamatan Pakal A,-7.24039,112.62508,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),10,Universitas Wijaya Putera,False,Two-way Stop,Outbound,Universitas Wijaya Putra A,-7.24371,112.6329,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),11,Polsek Benowo,False,Two-way Stop,Outbound,Polsek Benowo A,-7.24733,112.63841,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),12,Kelurahan Kandangan,False,Two-way Stop,Outbound,Kantor Kelurahan Kandangan A,-7.25248,112.65288,Near Kandangan station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),13,Kelurahan Banjarsugihan,False,Two-way Stop,Outbound,Kantor Kelurahan Banjar Sugihan A,-7.25363,112.65735,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),14,Manukan Kulon,False,Two-way Stop,Outbound,Manukan Kulon A,-7.25572,112.66345,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),15,Bibis,False,Transit Stop,Outbound,Bibis A,-7.2583905,112.6776749,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),16,Karangpoh,False,Transit Stop,Outbound,Karangpoh A,-7.2588,112.68287,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),17,Samsat Tandes,False,Transit Stop,Outbound,Samsat Tandes 2,-7.2595,112.68778,Near Tandes station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),18,Tanjungsari,False,Two-way Stop,Outbound,Tanjungsari A,-7.2616,112.69363,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),19,Simojawar,False,Two-way Stop,Outbound,Simojawar A,-7.26681,112.70176,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),20,Simo Kalangan,False,Two-way Stop,Outbound,Simo Kalangan A,-7.26686,112.70811,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),21,Simo Katrungan Kidul,False,Two-way Stop,Outbound,Simo Katrungan Kidul A,-7.26895,112.71543,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),22,Banyu Urip,False,Two-way Stop,Outbound,Banyu Urip A,-7.27023,112.71949,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),23,Butulan,False,Two-way Stop,Outbound,Butulan A,-7.27165,112.72324,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),24,Kupang Krajan,False,Two-way Stop,Outbound,Kupang Krajan A,-7.26997,112.72848,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),25,Pasar Kembang,False,Two-way Stop,Outbound,Pasar Kembang A,-7.27246,112.7275,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),26,Wonorejo,False,Two-way Stop,Outbound,Wonorejo A,-7.26724,112.72954,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),27,Kedungdoro,False,Two-way Stop,Outbound,Kedung Doro A,-7.26097,112.73204,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),28,Sindoro,False,Transit Stop,Outbound,Sindoro A,-7.25753,112.73349,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),29,SMPN 3,False,Transit Stop,Outbound,SMPN 3,-7.25595,112.73602,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),30,Siola,False,Transit Stop,Outbound,Siola,-7.2575,112.738,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Outbound (Terminal Benowo -> Tunjungan),31,Tunjungan,False,Transit Stop,Outbound,Tunjungan,-7.2597853,112.7392414,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),32,Tunjungan,False,Transit Stop,Inbound,Tunjungan,-7.2597853,112.7392414,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),33,Simpang Dukuh,False,Transit Stop,Inbound,Simpang Dukuh,-7.2629239,112.7418576,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),34,Gubernur Suryo,False,Transit Stop,Inbound,Gubernur Suryo,-7.2637315,112.7440154,Route destination/turnaround
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),35,Pangsud,False,Transit Stop,Inbound,Pangsud,-7.26634,112.74505,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),36,Sonokembang,False,Transit Stop,Inbound,Sono Kembang,-7.269589,112.743836,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),37,Basra 2,False,Transit Stop,Inbound,Basra 2,-7.26813,112.74131,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),38,Kaliasin,False,Transit Stop,Inbound,Kaliasin,-7.264812,112.740923,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),39,Embong Malang,False,Transit Stop,Inbound,Surabaya Embong Malang,-7.26044,112.73749,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),40,Embong Malang 2,False,One-way Stop,Inbound,Embong Malang 2,-7.25894,112.73412,Downtown loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),41,Kedungdoro,False,Two-way Stop,Inbound,Kedung Doro B,-7.26145,112.73206,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),42,Wonorejo,False,Two-way Stop,Inbound,Wonorejo B,-7.26738,112.72972,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),43,Pasar Kembang,False,Two-way Stop,Inbound,Pasar Kembang B,-7.27288,112.72764,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),44,Kupang Krajan,False,Two-way Stop,Inbound,Kupang Krajan B,-7.27029,112.72869,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),45,Butulan,False,Two-way Stop,Inbound,Butulan B,-7.27166,112.72296,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),46,Banyu Urip,False,Two-way Stop,Inbound,Banyu Urip B,-7.27037,112.71929,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),47,Simo Katrungan Kidul,False,Two-way Stop,Inbound,Simo Katrungan Kidul B,-7.26913,112.71544,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),48,Simo Kalangan,False,Two-way Stop,Inbound,Simo Kalangan B,-7.267336,112.708409,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),49,Simojawar,False,Two-way Stop,Inbound,Simojawar 1 B,-7.26702,112.70164,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),50,Tanjungsari,False,Two-way Stop,Inbound,Tanjungsari B,-7.26187,112.69342,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),51,Samsat Tandes,False,Transit Stop,Inbound,Samsat Tandes 1,-7.2597779,112.6878688,Near Tandes station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),52,Karangpoh,False,Transit Stop,Inbound,Karangpoh B,-7.25902,112.68304,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),53,Bibis,False,Transit Stop,Inbound,Bibis B,-7.2586223,112.6776477,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),54,Manukan Kulon,False,Two-way Stop,Inbound,Manukan Kulon B,-7.2559,112.66335,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),55,Kelurahan Banjarsugihan,False,Two-way Stop,Inbound,Kantor Kelurahan Banjar Sugihan B,-7.25387,112.65756,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),56,Kelurahan Kandangan,False,Two-way Stop,Inbound,Kantor Kelurahan Kandangan B,-7.25272,112.65306,Near Kandangan station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),57,Polsek Benowo,False,Two-way Stop,Inbound,Polsek Benowo B,-7.24761,112.63855,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),58,Universitas Wijaya Putera,False,Two-way Stop,Inbound,Universitas Wijaya Putra B,-7.24391,112.63281,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),59,Kecamatan Pakal,False,Two-way Stop,Inbound,Kantor Kecamatan Pakal B,-7.24062,112.62503,
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),60,Stasiun Benowo,False,Two-way Stop,Inbound,Stasiun Benowo B,-7.23496,112.61485,Near Benowo station
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),61,Terminal Benowo,True,Terminus,Inbound,Terminal Benowo,-7.2355833,112.6079826,Intercity/feeder terminal
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),62,Singgapur,False,One-way Stop,Inbound,Singgapur A,-7.23243,112.60924,Northbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),63,Raya Sumberrejo,False,One-way Stop,Inbound,Raya Sumberejo A,-7.23043,112.60976,Northbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),64,Sumberrejo Makmur 1,False,One-way Stop,Inbound,Sumberejo Makmur 1A,-7.22921,112.60853,Northbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),65,Sumberrejo Makmur 2,False,One-way Stop,Inbound,Sumberejo Makmur 2A,-7.22793,112.60723,Northbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),66,Puskesmas Sumberrejo,False,One-way Stop,Inbound,Puskesmas Sumberejo A,-7.22702,112.60629,Northbound loop
+Suroboyo Bus,R5,Terminal Benowo - Tunjungan p.p.,Return (Tunjungan -> Terminal Benowo),67,Jembatan Cinta,False,One-way Stop,Inbound,Jembatan Cinta,-7.22165,112.60094,turnaround

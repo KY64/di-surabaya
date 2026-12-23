@@ -1,0 +1,78 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,notes
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),1,RSUD Eka Candrarini,True,Terminus,Outbound,RSUD Eka Candrarini 1,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),2,Penjaringan Asri,False,One-way Stop,Outbound,Penjaringan Asri,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),3,Rungkut Madya 2,False,Two-way Stop,Outbound,Rungkut Madya 2,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),4,Rungkut Asri Tengah,False,Two-way Stop,Outbound,Rungkut Asri Tengah,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),5,SMA Negeri 17,False,Two-way Stop,Outbound,SMA Negeri 17,Paired with Perpustakaan Kota
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),6,SMP Negeri 35,False,Two-way Stop,Outbound,SMP Negeri 35,Paired with Rungkut Asri
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),7,Rungkut Asri 1,False,Two-way Stop,Outbound,Rungkut Asri 1,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),8,Kantor Kelurahan Kali Rungkut,False,Two-way Stop,Outbound,Kantor Kelurahan Kali Rungkut,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),9,SPBU Panjang Jiwo,False,One-way Stop,Outbound,SPBU Panjang Jiwo,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),10,Nginden Intan Raya,False,Two-way Stop,Outbound,Nginden Intan Raya,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),11,Nginden Intan Raya 2,False,Two-way Stop,Outbound,Nginden Intan Raya 2,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),12,SDN Nginden Jangkungan,False,Two-way Stop,Outbound,SDN Nginden Jangkungan,Paired with Nginden Baru
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),13,Nginden Semolo,False,Transit Stop,Outbound,Nginden Semolo,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),14,UNTAG,False,Transit Stop,Outbound,UNTAG,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),15,Makam Pumpungan,False,Transit Stop,Outbound,Makam Pumpungan,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),16,Terminal Bratang,True,Transit Stop,Outbound,Terminal Bratang,Major feeder hub; satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),17,Ruko Barata Jaya,False,Transit Stop,Outbound,Ruko Barata Jaya,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),18,Pegadaian Bratang Binangun,False,Transit Stop,Outbound,Pegadaian Bratang Binangun,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),19,Maybank Bratang Binangun,False,Transit Stop,Outbound,Maybank Bratang Binangun,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),20,UBAYA Ngagel A,False,One-way Stop,Outbound,Ubaya Ngagel A,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),21,Manyar Rejo,False,Two-way Stop,Outbound,Manyar Rejo,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),22,Manyar Kartika Barat,False,Two-way Stop,Outbound,Manyar Kartika Barat,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),23,Klinik Gotong Royong,False,Two-way Stop,Outbound,Klinik Gotong Royong,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),24,Manyar Kartika,False,Two-way Stop,Outbound,Manyar Kartika,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),25,STEISIA,False,Two-way Stop,Outbound,STIESIA,Spelled STEISIA on FD13 map
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),26,Manyar Tirtomoyo,False,Transit Stop,Outbound,Manyar Tirtomoyo,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),27,Manyar Tirtoasri,False,Transit Stop,Outbound,Manyar Tirtoasri,Paired with Tirtoyoso Utara; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),28,Manyar Tirtoyoso A,False,Transit Stop,Outbound,Manyar Tirtoyoso A,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),29,Manyar Tirtoyoso B,False,Transit Stop,Outbound,Manyar Tirtoyoso B,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),30,RSUD Dr. Soetomo 2,False,Transit Stop,Outbound,RSUD Dr. Soetomo 2 A,Paired with UNAIR Kampus A; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),31,SMA Negeri 4,False,Transit Stop,Outbound,SMA Negeri 4,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),32,SMP Negeri 29,False,Transit Stop,Outbound,SMP Negeri 29,Paired with Gubeng Baru; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),33,Banda B,False,Transit Stop,Outbound,Halte Banda B,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),34,Ruko Gubeng,False,Transit Stop,Outbound,Halte Ruko Gubeng B,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),35,Sumatera,False,Transit Stop,Outbound,Sumatera,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),36,Monkasel,False,Transit Stop,Outbound,Monkasel,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),37,Pemuda,False,Transit Stop,Outbound,Pemuda,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),38,Yos Sudarso,False,Transit Stop,Outbound,Yos Sudarso,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),39,Balaikota A,False,Transit Stop,Outbound,Balai Kota A,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),40,SMA Negeri 1,False,One-way Stop,Outbound,SMA Negeri 1,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Outbound (RSUD Eka Candrarini -> RSUD dr. M Soewandhie),41,RSUD dr. M Soewandhie,True,Terminus,Outbound,RSUD Dr. Mohamad Soewandhi,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),42,RSUD dr. M Soewandhie,True,Terminus,Inbound,RSUD Dr. Mohamad Soewandhi,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),43,Legundi B,False,One-way Stop,Inbound,Legundi B,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),44,Sumatera,False,Transit Stop,Inbound,Sumatera,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),45,Ruko Gubeng,False,Transit Stop,Inbound,Halte Ruko Gubeng B,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),46,Gubeng Baru,False,Transit Stop,Inbound,Stasiun Gubeng Baru,Train station; paired with SMP Negeri 29
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),47,Balai Yasa Gubeng,False,One-way Stop,Inbound,Balai Yasa Gubeng,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),48,Moestopo,False,Transit Stop,Inbound,Moestopo,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),49,UNAIR Kampus A,False,Transit Stop,Inbound,Unair Kampus A,Paired with RSUD Dr. Soetomo 2; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),50,Tirtoyoso Utara,False,Transit Stop,Inbound,Tirtoyoso Utara,Paired with Manyar Tirtoasri; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),51,Manyar Tirtomoyo,False,Transit Stop,Inbound,Manyar Tirtomoyo,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),52,STEISIA,False,Two-way Stop,Inbound,STIESIA,Spelled STEISIA on FD13 map
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),53,Manyar Kartika,False,Two-way Stop,Inbound,Manyar Kartika,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),54,Klinik Gotong Royong,False,Two-way Stop,Inbound,Klinik Gotong Royong,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),55,Manyar Kartika Barat,False,Two-way Stop,Inbound,Manyar Kartika Barat,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),56,Manyar Rejo,False,Two-way Stop,Inbound,Manyar Rejo,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),57,Taman Flora B,False,Transit Stop,Inbound,Taman Flora B,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),58,Manyar,False,Transit Stop,Inbound,Manyar,Satu arah; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),59,Makam Pumpungan,False,Transit Stop,Inbound,Makam Pumpungan,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),60,UNTAG,False,Transit Stop,Inbound,UNTAG,Halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),61,Nginden Baru,False,Two-way Stop,Inbound,Nginden Baru,Paired with SDN Nginden Jangkungan
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),62,Nginden Intan Raya 2,False,Two-way Stop,Inbound,Nginden Intan Raya 2,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),63,Nginden Intan Raya,False,Two-way Stop,Inbound,Nginden Intan Raya,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),64,Kantor Kelurahan Kali Rungkut,False,Two-way Stop,Inbound,Kantor Kelurahan Kali Rungkut,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),65,Rungkut Asri 1,False,Two-way Stop,Inbound,Rungkut Asri 1,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),66,Rungkut Asri,False,Two-way Stop,Inbound,Rungkut Asri,Paired with SMP Negeri 35
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),67,Perpustakaan Kota,False,Two-way Stop,Inbound,Perpustakaan Kota,Paired with SMA Negeri 17
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),68,Rungkut Asri Tengah,False,Two-way Stop,Inbound,Rungkut Asri Tengah,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),69,Rungkut Madya 2,False,Two-way Stop,Inbound,Rungkut Madya 2,
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),70,Rungkut Madya,False,One-way Stop,Inbound,Rungkut Madya,Satu arah
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),71,Purimas,False,Transit Stop,Inbound,Halte Purimas,Loop; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),72,Rektorat UPN A,False,Transit Stop,Inbound,Rektorat UPN A,Loop; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),73,Gunung Anyar Sawah A,False,Transit Stop,Inbound,Gunung Anyar Sawah A,Loop; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),74,Nusa Indah,False,One-way Stop,Inbound,Nusa Indah,Loop
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),75,Medokan Asri Timur B,False,Transit Stop,Inbound,Medokan Asri Timur B,Loop; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),76,Medokan Asri Tengah A,False,Transit Stop,Inbound,Medokan Asri Tengah A,Loop; halte integrasi
+Feeder Wirawiri,13,RSUD Ekacandrarini - RSUD Soewandhi p.p.,Return (RSUD dr. M Soewandhie -> RSUD Eka Candrarini),77,RSUD Eka Candrarini,True,Terminus,Inbound,RSUD Eka Candrarini 1,Halte integrasi

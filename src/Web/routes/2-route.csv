@@ -1,0 +1,63 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),1,PNR Mayjend,True,Terminus,Outbound,Park and Ride Mayjen Sungkono,-7.29085,112.71518,Park and Ride
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),2,Darmo Park B,False,Transit Stop,Outbound,Darmo Park 1,-7.2913882,112.7175366,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),3,Bintang Diponggo,False,Transit Stop,Outbound,Bintang Diponggo A,-7.2901902,112.7189299,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),4,SMP Gema 45,False,Two-way Stop,Outbound,SMP Gema 45 A,-7.29006,112.72142,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),5,Pakis Tirtosari,False,Two-way Stop,Outbound,Pakis Tirtosari A,-7.28996,112.72318,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),6,Wonokitri Besar,False,Two-way Stop,Outbound,Wonokitri Besar A,-7.28956,112.72684,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),7,Pakis Gunung,False,Two-way Stop,Outbound,Pakis Gunung A,-7.28644,112.72923,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),8,Pasar Pakis,False,Two-way Stop,Outbound,Pasar Pakis A,-7.28465,112.73071,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),9,Prapanca,False,Two-way Stop,Outbound,Prapanca A,-7.28379,112.73173,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),10,Amir Hamzah,False,Two-way Stop,Outbound,Amir Hamzah A,-7.28153,112.73059,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),11,Khairil Anwar,False,One-way Stop,Outbound,Khairil Anwar,-7.28104,112.73081,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),12,Danamon Diponegoro,False,One-way Stop,Outbound,Bank Danamon Diponegoro,-7.2805,112.73139,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),13,WR Supratman,False,Two-way Stop,Outbound,WR Supratman A,-7.27978,112.73433,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),14,Imam Bonjol,False,One-way Stop,Outbound,Imam Bonjol,-7.27894,112.73614,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),15,Teuku Umar,False,Two-way Stop,Outbound,Teuku Umar A,-7.27938,112.73876,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),16,Sawunggaling,False,One-way Stop,Outbound,Sawunggaling A,-7.27886,112.7399,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),17,Pandegiling,False,Transit Stop,Outbound,Pandegiling,-7.27784,112.74108,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),18,Urip Sumoharjo,False,Transit Stop,Outbound,Urip Sumoharjo 1,-7.27401,112.74194,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),19,Basuki Rahmat,False,Transit Stop,Outbound,Basra,-7.27178,112.74156,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),20,Basra 2,False,Transit Stop,Outbound,Basra 2,-7.26813,112.74131,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),21,Embong Wungu,False,One-way Stop,Outbound,Embong Wungu,-7.26539,112.74132,Northbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),22,Taman Apsari,False,One-way Stop,Outbound,Taman Apsari,-7.26406,112.7424,Northbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),23,Gubernur Suryo,False,Transit Stop,Outbound,Gubernur Suryo,-7.2637315,112.7440154,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),24,Pangsud,False,Transit Stop,Outbound,Pangsud,-7.26634,112.74505,Southbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),25,Bambu Runcing,False,One-way Stop,Outbound,Bambu Runcing,-7.26719,112.74474,Southbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),26,PMI,False,One-way Stop,Outbound,PMI,-7.26822,112.74572,Southbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),27,Kayoon 1,False,Two-way Stop,Outbound,Kayoon 1A,-7.26855,112.74806,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),28,Kayoon 2,False,Two-way Stop,Outbound,Kayoon 2A,-7.2675,112.74917,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),29,Monkasel,False,Transit Stop,Outbound,Monkasel,-7.26586,112.7493,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),30,Pemuda,False,Transit Stop,Outbound,Pemuda,-7.26527,112.74767,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),31,Yos Sudarso,False,Transit Stop,Outbound,Yos Sudarso,-7.2633,112.74589,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Outbound (PNR Mayjend -> Balai Kota),32,Balai Kota,True,Terminus,Outbound,Balai Kota A,-7.26095,112.74786,Terminus (Google Maps Outbound transit alights at Yos Sudarso)
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),33,Balai Kota,True,Terminus,Inbound,Balai Kota A,-7.26095,112.74786,Terminus (Google Maps Outbound transit alights at Yos Sudarso)
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),34,Slamet/Grand City,False,Transit Stop,Inbound,Slamet,-7.26282,112.75034,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),35,Kayoon 2,False,Two-way Stop,Inbound,Kayoon 2B,-7.26742,112.74939,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),36,Kayoon 1,False,Two-way Stop,Inbound,Kayoon 1B,-7.2687,112.74808,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),37,Embong Kemiri,False,Two-way Stop,Inbound,Embong Kemiri,-7.2693,112.74521,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),38,Sonokembang,False,Transit Stop,Inbound,Sono Kembang,-7.269589,112.743836,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),39,Sonokembang 2,False,One-way Stop,Inbound,Sonokembang 2,-7.2715,112.7431,Westbound
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),40,Urip Sumoharjo,False,Transit Stop,Inbound,Urip Sumoharjo 2,-7.27405,112.74215,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),41,Pandegiling,False,Transit Stop,Inbound,Pandegiling 2,-7.27796,112.74131,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),42,Kartini,False,One-way Stop,Inbound,Kartini,-7.2797,112.74001,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),43,Teuku Umar,False,Two-way Stop,Inbound,Teuku Umar B,-7.27938,112.7381,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),44,SDK Petra,False,One-way Stop,Inbound,SDN Kristen Petra,-7.28035,112.73716,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),45,WR Supratman,False,Two-way Stop,Inbound,WR Supratman B,-7.2801403,112.7357965,Corrected order after SDK Petra (before Kupang Segunting)
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),46,Kupang Segunting,False,One-way Stop,Inbound,Kupang Segunting,-7.27877,112.7343,Corrected order after WR Supratman
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),47,Anwari,False,One-way Stop,Inbound,Anwari,-7.2783917,112.7314555,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),48,Simpang Kartini,False,One-way Stop,Inbound,Simpang Kartini,-7.27846,112.7297,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),49,Ronggowarsito,False,One-way Stop,Inbound,Ronggowarsito,-7.27891,112.72906,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),50,Banyu Urip Wetan,False,One-way Stop,Inbound,Banyu Urip Wetan,-7.27985,112.72849,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),51,Kembang Kuning,False,One-way Stop,Inbound,Kembang Kuning,-7.28101,112.72927,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),52,Masjid Rahmat,False,One-way Stop,Inbound,Masjid Rahmad,-7.28159,112.72959,Westbound loop
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),53,Amir Hamzah,False,Two-way Stop,Inbound,Amir Hamzah B,-7.28166,112.73077,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),54,Prapanca,False,Two-way Stop,Inbound,Prapanca B,-7.28377,112.73182,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),55,Pasar Pakis,False,Two-way Stop,Inbound,Pasar Pakis B,-7.28464,112.73088,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),56,Pakis Gunung,False,Two-way Stop,Inbound,Pakis Gunung B,-7.28641,112.72933,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),57,Wonokitri Besar,False,Two-way Stop,Inbound,Wonokitri Besar B,-7.28965,112.72684,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),58,Pakis Tirtosari,False,Two-way Stop,Inbound,Pakis Tirtosari B,-7.29001,112.72322,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),59,SMP Gema 45,False,Two-way Stop,Inbound,SMP Gema 45 B,-7.29019,112.72133,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),60,Bintang Diponggo,False,Transit Stop,Inbound,Bintang Diponggo B,-7.29044,112.71909,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),61,Darmo Park A,False,Transit Stop,Inbound,Darmo Park A,-7.29167,112.71745,
+Feeder Wirawiri,2,PNR Mayjend - Balai Kota p.p.,Return (Balai Kota -> PNR Mayjend),62,PNR Mayjend,True,Terminus,Inbound,Park and Ride Mayjen Sungkono,-7.29085,112.71518,Park and Ride

@@ -1,0 +1,50 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),1,Terminal Purabaya,True,Terminus,Outbound,Terminal Bus Purabaya,-7.3508788,112.7244952,Intercity bus station
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),2,UINSA 2,False,One-way Stop,Outbound,UINSA 2A,-7.34307,112.78633,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),3,Gunung Anyar Timur,False,Transit Stop,Outbound,Gunung Anyar Timur A,-7.33973,112.78454,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),4,Gunung Anyar Lor,False,One-way Stop,Outbound,Gunung Anyar Lor A,-7.33401,112.7813,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),5,Rungkut Madya,False,Transit Stop,Outbound,Rungkut Madya A,-7.33108,112.78098,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),6,Penjaringan Asri,False,One-way Stop,Outbound,Penjaringan Asri A,-7.32783,112.7813,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),7,Pandugo,False,Transit Stop,Outbound,Pandugo A,-7.32179,112.78091,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),8,SKG MERR A,False,Transit Stop,Outbound,SKG Merr A,-7.30603,112.78073,Northbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),9,Semolowaru,False,One-way Stop,Outbound,Semolowaru A,-7.30055,112.78162,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),10,ITATS,False,Transit Stop,Outbound,ITATS,-7.2914,112.7805,Northbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),11,SMPN 19,False,Transit Stop,Outbound,SMPN 19,-7.28864,112.78055,Northbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),12,RS Haji,False,One-way Stop,Outbound,RS Haji A,-7.28425,112.78079,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),13,Kertajaya Indah,False,Transit Stop,Outbound,Kertajaya Indah,-7.28031,112.78198,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),14,Bundaran ITS,False,Transit Stop,Outbound,Bundaran ITS,-7.279232,112.7897788,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),15,ITS,False,Transit Stop,Outbound,ITS,-7.2795197,112.7900028,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),16,Manyar Kerta Adi,False,Transit Stop,Outbound,Manyar Kerta Adi,-7.28057,112.78231,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),17,KONI MERR,False,Transit Stop,Outbound,Koni Merr,-7.27964,112.78074,Northbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),18,Galaxy,False,Transit Stop,Outbound,Galaxy 1,-7.27625,112.78107,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),19,UNAIR C,False,Transit Stop,Outbound,UNAIR A,-7.26915,112.78222,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),20,Mulyorejo A,False,One-way Stop,Outbound,Mulyorejo A,-7.26226,112.78279,Northbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),21,Kalijudan,False,One-way Stop,Outbound,Kalijudan A,-7.25449,112.7824,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),22,RSIA,False,One-way Stop,Outbound,RSIA A,-7.25112,112.78369,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),23,Kenjeran 1,False,One-way Stop,Outbound,Kenjeran A,-7.25212,112.79312,Eastbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Outbound (Terminal Purabaya -> Kenpark),24,Kenpark,True,Terminus,Outbound,Kenjeran Park,-7.25254,112.79586,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),25,Kenpark,True,Terminus,Inbound,Kenjeran Park,-7.25254,112.79586,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),26,Superindo,False,One-way Stop,Inbound,Superindo,-7.2521506,112.7919157,Westbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),27,RSIA,False,One-way Stop,Inbound,RSIA B,-7.25099,112.78402,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),28,Kalijudan,False,One-way Stop,Inbound,Kalijudan B,-7.25576,112.78239,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),29,Mulyorejo B,False,Transit Stop,Inbound,Mulyorejo B,-7.26408,112.78318,Southbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),30,UNAIR C,False,Transit Stop,Inbound,UNAIR B,-7.26903,112.78251,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),31,Galaxy,False,Transit Stop,Inbound,Galaxy 2,-7.27564,112.78158,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),32,Kertajaya Indah,False,Transit Stop,Inbound,Kertajaya Indah,-7.28031,112.78198,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),33,Bundaran ITS,False,Transit Stop,Inbound,Bundaran ITS,-7.279232,112.7897788,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),34,ITS,False,Transit Stop,Inbound,ITS,-7.2795197,112.7900028,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),35,Manyar Kerta Adi,False,Transit Stop,Inbound,Manyar Kerta Adi,-7.28057,112.78231,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),36,RS Haji,False,One-way Stop,Inbound,RS Haji B,-7.28237,112.78098,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),37,Kopertis,False,Transit Stop,Inbound,Kopertis,-7.28851,112.78081,Southbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),38,UKDC,False,Transit Stop,Inbound,UKDC,-7.29157,112.78083,Southbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),39,Semolowaru,False,One-way Stop,Inbound,Semolowaru B,-7.3017,112.7818,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),40,SKG MERR B,False,Transit Stop,Inbound,SKG Merr B,-7.30571,112.78109,Southbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),41,Dinamika,False,One-way Stop,Inbound,Dinamika,-7.31204,112.78075,Southbound
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),42,Pandugo,False,Transit Stop,Inbound,Pandugo B,-7.32177,112.78117,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),43,RSUD Ekacandrarini,False,Transit Stop,Inbound,RSUD Eka Candrarini 1,-7.3269,112.78419,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),44,Penjaringan Asri,False,Transit Stop,Inbound,Penjaringan Asri,-7.32761,112.78158,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),45,Rungkut Madya,False,Transit Stop,Inbound,Rungkut Madya B,-7.33028,112.78138,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),46,Gunung Anyar Lor,False,One-way Stop,Inbound,Gunung Anyar Lor B,-7.33446,112.78173,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),47,Gunung Anyar Timur,False,Transit Stop,Inbound,Gunung Anyar Timur B,-7.33952,112.78479,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),48,UINSA 2,False,One-way Stop,Inbound,UINSA 2B,-7.34298,112.7866,
+Feeder Wirawiri,12,Terminal Purabaya - Kenpark p.p.,Return (Kenpark -> Terminal Purabaya),49,Terminal Purabaya,True,Terminus,Inbound,Terminal Bus Purabaya,-7.3508788,112.7244952,Intercity bus station

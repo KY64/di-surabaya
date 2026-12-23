@@ -1,0 +1,30 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ pageTitle }}</title>
+
+    <meta name="description" content="{{ pageDescription }}">
+    <link rel="canonical" href="{{ pageUrl }}">
+
+    <meta property="og:title" content="{{ ogTitle or pageTitle }}">
+    <meta property="og:description" content="{{ ogDescription or pageDescription }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ pageUrl }}">
+    <meta property="og:site_name" content="Di Surabaya">
+    <meta property="og:locale" content="id_ID">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ ogTitle or pageTitle }}">
+    <meta name="twitter:description" content="{{ ogDescription or pageDescription }}">
+
+    <link rel="icon" href="{{ assetBase }}assets/logo.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="{{ assetBase }}favicon.ico" sizes="any">
+
+    <link rel="preload" href="{{ assetBase }}styles.css" as="style">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+
+    <link rel="stylesheet" href="{{ assetBase }}styles.css">
+    {% if jsonLd %}<script type="application/ld+json">{{ jsonLd | safe }}</script>{% endif %}
+    {% if jsonLdSecond %}<script type="application/ld+json">{{ jsonLdSecond | safe }}</script>{% endif %}
+</head>

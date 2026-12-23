@@ -1,0 +1,79 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),1,Terminal Purabaya,True,Terminus,Outbound,Terminal Bus Purabaya,-7.3508788,112.7244952,Intercity bus station
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),2,Dukuh Menanggal,False,Transit Stop,Outbound,Dukuh Menanggal,-7.3434528,112.7288806,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),3,Siwalankerto,False,Transit Stop,Outbound,Siwalankerto,-7.3367318,112.7290802,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),4,Taman Pelangi,False,Transit Stop,Outbound,Taman Pelangi,-7.32934,112.7307745,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),5,Jemursari,False,One-way Stop,Outbound,Jemursari A,-7.32732,112.73418,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),6,Jemursari Utara,False,One-way Stop,Outbound,Jemursari,-7.32596,112.73658,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),7,RSI Jemursari,False,One-way Stop,Outbound,RSI Jemursari A,-7.3234,112.74109,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),8,Kantor Pertamina,False,Transit Stop,Outbound,Kantor Pertamina A,-7.32,112.7472,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),9,Dinas Kesehatan Kota,False,Transit Stop,Outbound,Kantor Dinas Kesehatan A,-7.31704,112.75194,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),10,Prapen Indah Timur,False,One-way Stop,Outbound,Prapen Indah Timur A,-7.31229,112.75665,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),11,Sidosermo Indah,False,One-way Stop,Outbound,Sidosermo Indah,-7.30901,112.75927,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),12,Nginden,False,Transit Stop,Outbound,Nginden A,-7.30464,112.76201,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),13,Terminal Bratang,True,Transit Stop,Outbound,Terminal Bratang,-7.2987679,112.7611573,Major feeder hub
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),14,Taman Flora,False,Transit Stop,Outbound,Taman Flora A,-7.29524,112.76214,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),15,UBAYA Ngagel,False,Transit Stop,Outbound,Ubaya Ngagel B,-7.29379,112.76152,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),16,Krukah Timur,False,Transit Stop,Outbound,Krukah,-7.29375,112.75637,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),17,Ngagel Jaya,False,One-way Stop,Outbound,Ngagel Jaya A,-7.29156,112.75557,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),18,Puskesmas Pucang Sewu,False,One-way Stop,Outbound,Puskesmas Pucang Sewu A,-7.28668,112.75571,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),19,Gedung Pamulangan,False,One-way Stop,Outbound,Gedung Pamulangan A,-7.28338,112.75573,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),20,Gubeng Kertajaya,False,One-way Stop,Outbound,Gubeng Kertajaya A,-7.28007,112.7557,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),21,Gubeng Airlangga,False,Transit Stop,Outbound,Gubeng Airlangga,-7.27345,112.75623,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),22,Lapangan Hockey,False,Transit Stop,Outbound,Lapangan Hockey,-7.26751,112.75645,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),23,UNAIR Kampus A,False,Transit Stop,Outbound,Unair Kampus A,-7.2656209,112.7575806,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),24,Kedung Tarukan,False,One-way Stop,Outbound,Kedung Tarukan A,-7.26582,112.762,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),25,Mojo Kidul,False,One-way Stop,Outbound,Mojo Kidul A,-7.26596,112.76598,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),26,SMKN 5,False,One-way Stop,Outbound,SMKN 5 A,-7.26648,112.76841,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),27,Dharmahusada Utara,False,One-way Stop,Outbound,Dharmahusada Utara A,-7.26706,112.77149,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),28,Simpang Dharmahusada Utara,False,One-way Stop,Outbound,Simpang Dharmahusada Utara A,-7.2647,112.77214,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),29,Kalikepiting,False,One-way Stop,Outbound,Kalikepiting,-7.26346,112.77116,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),30,Kalijudan Indah,False,One-way Stop,Outbound,Kalijudan Indah A,-7.26384,112.77499,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),31,SMP Hidayatul Ummah,False,One-way Stop,Outbound,SMP Hidayatul Ummah,-7.2645,112.78031,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),32,Mulyorejo B,False,Transit Stop,Outbound,Mulyorejo B,-7.26408,112.78318,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),33,UNAIR C,True,Terminus,Outbound,UNAIR B,-7.26903,112.78251,UNAIR Kampus C
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),34,UNAIR Kampus C,False,One-way Stop,Outbound,UNAIR Kampus C A,-7.27011,112.78359,Eastbound loop
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),35,RS UNAIR,False,One-way Stop,Outbound,RS UNAIR,-7.27034,112.78542,Eastbound loop
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),36,Sutorejo Barat,False,One-way Stop,Outbound,Sutorejo,-7.27081,112.78906,Eastbound loop
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),37,Dharmahusada Regency,False,One-way Stop,Outbound,Dharmahusada Regency,-7.27087,112.78753,Westbound loop
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),38,Galaxy,False,Transit Stop,Outbound,Galaxy 2,-7.27564,112.78158,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),39,Kertajaya Indah,False,Transit Stop,Outbound,Kertajaya Indah,-7.28031,112.78198,
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),40,Bundaran ITS,False,Transit Stop,Outbound,Bundaran ITS,-7.279232,112.7897788,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Outbound (Terminal Purabaya -> UNAIR C),41,PENS,False,Transit Stop,Outbound,PENS B,-7.27561,112.79318,Loop turnaround
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),42,PENS,False,Transit Stop,Inbound,PENS A,-7.27576,112.79339,Loop turnaround
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),43,ITS,False,Transit Stop,Inbound,ITS,-7.2795197,112.7900028,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),44,KONI MERR,False,Transit Stop,Inbound,Koni Merr,-7.27964,112.78074,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),45,Galaxy,False,Transit Stop,Inbound,Galaxy 1,-7.27625,112.78107,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),46,UNAIR C,True,Terminus,Inbound,UNAIR A,-7.26915,112.78222,UNAIR Kampus C
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),47,Airlangga Convention Center,False,One-way Stop,Inbound,Airlangga Convention Center,-7.26503,112.78281,Northbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),48,SMA Hidayatul Ummah,False,One-way Stop,Inbound,SMA Hidayatul Ummah,-7.2644,112.78102,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),49,Kalijudan Indah,False,One-way Stop,Inbound,Kalijudan Indah B,-7.26425,112.77608,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),50,Simpang Dharmahusada Utara,False,One-way Stop,Inbound,Simpang Dharmahusada Utara B,-7.26469,112.77225,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),51,Dharmahusada Utara,False,One-way Stop,Inbound,Dharmahusada Utara B,-7.26698,112.77163,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),52,SWK Dharmahusada,False,One-way Stop,Inbound,SWK Dharmahusada A,-7.26839,112.77404,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),53,SMKN 5,False,One-way Stop,Inbound,SMKN 5 B,-7.26682,112.76878,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),54,Mojo Kidul,False,One-way Stop,Inbound,Mojo Kidul B,-7.26616,112.76578,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),55,Kedung Tarukan,False,One-way Stop,Inbound,Kedung Tarukan B,-7.26595,112.76208,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),56,RSUD Soetomo 2,False,Transit Stop,Inbound,RSUD Dr. Soetomo 2 A,-7.26591,112.75782,Westbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),57,RSUD Soetomo,False,Transit Stop,Inbound,RSUD Dr Soetomo,-7.26928,112.75655,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),58,UNAIR Kampus B,False,Transit Stop,Inbound,UNAIR Kampus B,-7.27365,112.7564,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),59,Gubeng Kertajaya,False,One-way Stop,Inbound,Gubeng Kertajaya B,-7.28028,112.75597,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),60,Gedung Pamulangan,False,One-way Stop,Inbound,Gedung Pamulangan B,-7.28329,112.75592,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),61,Puskesmas Pucang Sewu,False,One-way Stop,Inbound,Puskesmas Pucang Sewu B,-7.28651,112.75592,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),62,Ngagel Jaya,False,One-way Stop,Inbound,Ngagel Jaya B,-7.29209,112.75566,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),63,Bilka,False,Transit Stop,Inbound,Bilka,-7.29352,112.75614,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),64,UBAYA Ngagel,False,Transit Stop,Inbound,Ubaya Ngagel A,-7.29358,112.76112,Eastbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),65,Taman Flora,False,Transit Stop,Inbound,Taman Flora B,-7.29532,112.76243,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),66,Manyar,False,Transit Stop,Inbound,Manyar,-7.2991121,112.7619937,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),67,Nginden,False,Transit Stop,Inbound,Nginden B,-7.3049,112.76227,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),68,SMAN 16,False,One-way Stop,Inbound,SMAN 16,-7.30943,112.75943,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),69,Prapen Indah Timur,False,One-way Stop,Inbound,Prapen Indah Timur B,-7.31293,112.75662,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),70,Dinas Kesehatan Kota,False,Transit Stop,Inbound,Kantor Dinas Kesehatan B,-7.31726,112.75224,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),71,Kantor Pertamina,False,Transit Stop,Inbound,Kantor Pertamina B,-7.32027,112.74741,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),72,RSI Jemursari,False,Two-way Stop,Inbound,RSI Jemursari B,-7.32446,112.73998,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),73,Jemursari Selatan,False,One-way Stop,Inbound,Jemursari,-7.3265,112.73639,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),74,Jemursari,False,One-way Stop,Inbound,Jemursari B,-7.32754,112.73388,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),75,Jemur Ngawinan,False,Transit Stop,Inbound,Jemur Ngawinan,-7.32867,112.73171,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),76,Siwalankerto 2,False,Transit Stop,Inbound,Siwalankerto 2,-7.33692,112.72955,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),77,Kertomenanggal,False,Transit Stop,Inbound,Kerto Menanggal,-7.3432842,112.7294492,Southbound
+Suroboyo Bus,R4,Terminal Purabaya - UNAIR Kampus C p.p.,Return (UNAIR C -> Terminal Purabaya),78,Terminal Purabaya,True,Terminus,Inbound,Terminal Bus Purabaya,-7.3508788,112.7244952,Intercity bus station

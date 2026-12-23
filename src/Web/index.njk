@@ -1,39 +1,19 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panduan Surabaya Terkini | Transportasi, Darurat, & Info Kota</title>
-    
-    <meta name="description" content="Panduan singkat untuk Kota Surabaya, berisi informasi terkini tentang rute Suroboyo Bus, Feeder Wirawiri Suroboyo, Kereta Komuter, kontak darurat 112, 118, dan layanan publik lainnya.">
-    <meta name="keywords" content="Surabaya, Panduan Kota, Transportasi Surabaya, Suroboyo Bus, Feeder Surabaya, Wirawiri Surabaya, Kereta Komuter, Nomor Darurat Surabaya, Akun Layanan Publik Surabaya">
-    <meta property="og:title" content="Di Surabaya - Panduan Kota Pahlawan">
-    <meta property="og:description" content="Informasi penting dan cepat tentang transportasi dan layanan darurat di Surabaya.">
-    <meta property="og:type" content="website">
-    
-    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-    <link rel="alternate icon" href="favicon.ico" sizes="any">
-
-    <link rel="preload" href="styles.css" as="style">
-
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
-    
-    <link rel="stylesheet" href="styles.css">
-</head>
+{% set pageTitle = "Panduan Surabaya Terkini | Transportasi, Darurat, & Info Kota" %}
+{% set pageDescription = "Panduan singkat untuk Kota Surabaya, berisi informasi terkini tentang rute Suroboyo Bus, Feeder Wirawiri Suroboyo, Kereta Komuter, kontak darurat 112, 119, dan layanan publik lainnya." %}
+{% set pageUrl = "https://di-surabaya.com/" %}
+{% set isHomepage = true %}
+{% set ogTitle = "Di Surabaya - Panduan Kota Pahlawan" %}
+{% set ogDescription = "Informasi penting dan cepat tentang transportasi dan layanan darurat di Surabaya." %}
+{% include "_head.njk" %}
 <body>
 
     <div class="container">
-        
-        <header class="site-header">
-            <div class="logo">
-                <h1>di<br>surabaya.</h1>
-                <p class="logo-tagline">Panduan Kota Pahlawan</p>
-                <p class="officiality-note">Situs ini <strong>bukan resmi milik pemerintah</strong> melainkan inisiatif individu yang kesulitan mencari informasi resmi pemerintah yang tersebar di beberapa situs dan "tersembunyi" di halaman situs resmi.</p>
-            </div>
-            <a href="#transportasi-surabaya" class="masthead-logo" aria-label="Kembali ke direktori panduan kota">
-                <img src="assets/logo.svg" alt="Logo di Surabaya" class="site-logo" width="148" height="120">
-            </a>
-        </header>
+
+{% set logoHref = "#transportasi-surabaya" %}
+{% set logoLabel = "Kembali ke direktori panduan kota" %}
+{% include "_header.njk" %}
 
         <main class="main-content">
 
@@ -42,16 +22,16 @@
                     <h2 class="section-title">Transportasi</h2>
                     <span class="section-tag">PUB</span>
                 </div>
-                
+
                 <div class="transport-list" id="transportList">
-                  <a href="https://drive.google.com/file/d/{{BUS_MAP_FILE_ID}}/view" target="_blank" rel="noopener" class="transport-card search-item">
+                  <a href="suroboyo-bus-feeder.html" class="transport-card search-item">
                         <div class="transport-content">
                             <div>
                                 <h3 class="transport-title">Suroboyo Bus & Feeder</h3>
-                                <p class="transport-desc">Rute Bus, Feeder WiraWiri, & Halte</p>
+                                <p class="transport-desc">Rute Bus, Feeder Wirawiri, & Halte</p>
                             </div>
                             <div class="transport-action">
-                                <span class="badge-outline">MAPS</span>
+                                <span class="badge-outline">RUTE & HALTE</span>
                                 <i class="fa-solid fa-arrow-right arrow-icon"></i>
                             </div>
                         </div>
@@ -127,7 +107,7 @@
                     <h2 class="section-title">Akun Resmi</h2>
                     <span class="section-tag">NET</span>
                 </div>
-                
+
                 <nav class="social-container" id="socialList" aria-label="Akun Instagram resmi">
                     <a href="https://instagram.com/tourism.surabaya/" target="_blank" rel="noopener" class="social-link search-item" title="Instagram Resmi Turisme di Surabaya">
                         @tourism.surabaya
@@ -146,14 +126,7 @@
 
         </main>
 
-        <footer class="footer">
-            <div class="footer-brand">Surabaya, Indonesia.</div>
-            <a href="https://github.com/KY64/di-surabaya" target="_blank" rel="noopener" class="footer-github" aria-label="Buka repositori GitHub di-surabaya">
-                <i class="fa-brands fa-github" style="font-size: 14pt" aria-hidden="true"></i>
-                <span>Source</span>
-            </a>
-            <div class="footer-copy">&copy; 2026 / Data Publik</div>
-        </footer>
+{% include "_footer.njk" %}
 
     </div>
 

@@ -1,0 +1,38 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,latitude,longitude,notes
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),1,UNESA,True,Terminus,Outbound,UNESA,-7.2983343,112.6753578,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),2,Graha Family,False,Transit Stop,Outbound,Graha Familly A,-7.29248,112.67576,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),3,PTC,False,Transit Stop,Outbound,PTC A,-7.28831,112.67722,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),4,Jono Soewojo 1,False,Transit Stop,Outbound,Jono Soewojo 1,-7.2845,112.6814,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),5,Darmo Permai III,False,Two-way Stop,Outbound,Darmo Permai III B,-7.27638,112.68936,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),6,Satelit Indah,False,Transit Stop,Outbound,Satelit Indah A,-7.26583,112.69365,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),7,Tanjungsari,False,Two-way Stop,Outbound,Tanjungsari B,-7.26187,112.69342,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),8,Samsat Tandes,False,Transit Stop,Outbound,Samsat Tandes 1,-7.2597779,112.6878688,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),9,Karangpoh,False,Transit Stop,Outbound,Karangpoh B,-7.25902,112.68304,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),10,Sentong Asri,False,Two-way Stop,Outbound,Sentong Asri A,-7.25648,112.6806,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),11,Margomulyo Indah,False,Two-way Stop,Outbound,Margomulyo Indah A,-7.24766,112.68195,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),12,Margomulyo,False,Two-way Stop,Outbound,Margomulyo 1,-7.23662,112.6823,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),13,PKB Tandes,False,Two-way Stop,Outbound,PKB Tandes A,-7.23317,112.68243,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),14,Simpang Margomulyo,False,Two-way Stop,Outbound,Simpang Margomulyo A,-7.23058,112.68249,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),15,Tambak Sarioso,False,Two-way Stop,Outbound,Tambak Sarioso A,-7.22616,112.66626,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),16,Terminal Osowilangun,True,Terminus,Outbound,Terminal Bus Osowilangun,-7.21838,112.65302,Intercity bus station
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),17,Tambak Osowilangun,False,Two-way Stop,Outbound,Tambak Osowilangun A,-7.21241,112.6529,Loop outbound toward SWK Romokalisari
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Outbound (UNESA -> SWK Romokalisari),18,SWK Romokalisari,False,One-way Stop,Outbound,SWK Romokalisari,-7.19864,112.66452,Western turnaround loop
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),19,SWK Romokalisari,False,One-way Stop,Inbound,SWK Romokalisari,-7.19864,112.66452,Western turnaround loop
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),20,Tambak Osowilangun,False,Two-way Stop,Inbound,Tambak Osowilangun B,-7.21033,112.65227,Loop return toward Terminal Osowilangun
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),21,Terminal Osowilangun,True,Terminus,Inbound,Terminal Bus Osowilangun,-7.21838,112.65302,Intercity bus station
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),22,Tambak Sarioso,False,Two-way Stop,Inbound,Tambak Sarioso B,-7.22607,112.6665,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),23,Simpang Margomulyo,False,Two-way Stop,Inbound,Simpang Margomulyo B,-7.23021,112.6831,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),24,PKB Tandes,False,Two-way Stop,Inbound,PKB Tandes B,-7.23363,112.68285,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),25,Margomulyo,False,Two-way Stop,Inbound,Margomulyo 2,-7.23719,112.6829,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),26,Margomulyo Indah,False,Two-way Stop,Inbound,Margomulyo Indah B,-7.2484,112.68251,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),27,Sentong Asri,False,Two-way Stop,Inbound,Sentong Asri B,-7.25587,112.6813,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),28,Karangpoh,False,Transit Stop,Inbound,Karangpoh A,-7.2588,112.68287,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),29,Samsat Tandes,False,Transit Stop,Inbound,Samsat Tandes 2,-7.2595,112.68778,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),30,Tanjungsari,False,Two-way Stop,Inbound,Tanjungsari A,-7.2616,112.69363,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),31,Satelit Indah,False,Transit Stop,Inbound,Satelit Indah B,-7.26569,112.69379,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),32,Darmo Permai III,False,Two-way Stop,Inbound,Darmo Permai III A,-7.27623,112.68947,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),33,Jono Soewojo 2,False,Transit Stop,Inbound,Jono Soewojo 2,-7.28486,112.68141,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),34,PTC,False,Transit Stop,Inbound,PTC B,-7.28882,112.67766,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),35,Graha Family Barat,False,Transit Stop,Inbound,Graha Familly B,-7.29266,112.67609,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),36,Bundaran UNESA,False,Transit Stop,Inbound,Bundaran UNESA,-7.2981,112.67569,
+Feeder Wirawiri,8,UNESA - Terminal Osowilangun p.p.,Return (SWK Romokalisari -> UNESA),37,UNESA,True,Terminus,Inbound,UNESA,-7.2983343,112.6753578,

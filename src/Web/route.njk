@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+{% include "_head.njk" %}
+<body>
+
+    <div class="container">
+
+{% include "_header.njk" %}
+
+        <main class="main-content">
+
+            <section class="section bus-intro">
+                <nav aria-label="Breadcrumb">
+                    <ol class="breadcrumb">
+                        <li><a href="../../index.html">Beranda</a></li>
+                        <li><a href="../../suroboyo-bus-feeder.html">Suroboyo Bus &amp; Feeder</a></li>
+                        <li aria-current="page">{{ route.displayCode }} {{ route.name }}</li>
+                    </ol>
+                </nav>
+                <p class="eyebrow">Transportasi · {{ route.operator }}</p>
+                <h1 class="page-title">{{ route.displayCode }} · {{ route.name }}</h1>
+                <p class="page-lede">{{ route.operator }} · {{ route.uniqueStopCount }} halte · kode rute {{ route.displayCode }}</p>
+                <p class="last-updated">Terakhir diperbarui: {{ lastUpdated }}</p>
+            </section>
+
+            {% for leg in route.legs %}
+            <section class="section route-direction">
+                <div class="section-header">
+                    <h2 class="section-title">{{ "Berangkat" if leg.id == "outbound" else "Pulang" }}</h2>
+                    <span class="section-tag">{{ route.displayCode }}</span>
+                </div>
+                <div class="route-direction-body">
+                    <p class="leg-summary">{{ leg.from }} → {{ leg.to }}</p>
+                    <p class="leg-count">{{ leg.stops | length }} pemberhentian</p>
+                    <ol class="stop-list">
+                    {% for stop in leg.stops %}
+                      {% set isTerminus = loop.first or loop.last or stop.stopType == "Terminus" %}
+                        <li class="stop-item{% if isTerminus %} is-terminus{% endif %}" id="stop-{{ leg.id }}-{{ stop.order }}">
+                            <span class="stop-order" aria-hidden="true">{{ stop.order }}</span>
+                            <span class="stop-body">
+                                <span class="stop-name">{{ stop.name }}</span>
+                                {% if stop.googleMapsName and stop.googleMapsName != stop.name %}<span class="stop-google">Google Maps: {{ stop.googleMapsName }}</span>{% endif %}
+                                {% if stop.notes %}<span class="stop-notes">{{ stop.notes }}</span>{% endif %}
+                                {% if stop.typeLabel or (stop.isTerminal and not isTerminus) or stop.transitLinks | length %}
+                                <span class="stop-badges">
+                                    {% if stop.typeLabel %}<span class="stop-badge{% if isTerminus %} is-terminus-badge{% endif %}">{{ stop.typeLabel }}</span>{% endif %}
+                                    {% if stop.isTerminal and not isTerminus %}<span class="stop-badge is-terminus-badge">Terminal</span>{% endif %}
+                                    {% for link in stop.transitLinks %}<a class="stop-cross" href="{{ link.href }}" aria-label="Buka rute {{ link.displayCode }} di halte {{ stop.name }}">Transit ke {{ link.code }}</a>{% endfor %}
+                                </span>
+                                {% endif %}
+                            </span>
+                            <a class="stop-maps" href="{{ stop.mapsUrl }}" target="_blank" rel="noopener" aria-label="Lihat {{ stop.name }} di Google Maps">Maps ↗</a>
+                        </li>
+                    {% endfor %}
+                    </ol>
+                </div>
+            </section>
+            {% endfor %}
+
+            <nav class="route-nav" aria-label="Navigasi rute">
+                {% if prevRoute %}<a class="route-nav-link" href="../{{ prevRoute.slug }}/">← {{ prevRoute.displayCode }} {{ prevRoute.name }}</a>{% endif %}
+                <a class="route-nav-link route-nav-hub" href="../../suroboyo-bus-feeder.html">Lihat semua rute</a>
+                {% if nextRoute %}<a class="route-nav-link" href="../{{ nextRoute.slug }}/">{{ nextRoute.displayCode }} {{ nextRoute.name }} →</a>{% endif %}
+            </nav>
+
+        </main>
+
+{% include "_footer.njk" %}
+
+    </div>
+
+</body>
+</html>

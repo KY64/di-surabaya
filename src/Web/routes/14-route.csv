@@ -1,0 +1,92 @@
+operator,route_code,route_name,leg,stop_order,stop_name,is_terminal,stop_type,direction,google_maps_name,notes
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),1,Terminal Bulak,True,Terminus,Outbound,Terminal Bulak,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),2,Puskesmas Pembantu Kenjeran,False,Transit Stop,Outbound,Puskesmas Pembantu Kenjeran,Paired with Cumpat; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),3,Kantor Kelurahan Kedung Cowek,False,Two-way Stop,Outbound,Kantor Kelurahan Kedung Cowek,Paired with Nambangan Perak
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),4,Nambangan,False,Two-way Stop,Outbound,Nambangan,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),5,Pasar Nambangan,False,Two-way Stop,Outbound,Pasar Nambangan,Paired with SMA Negeri 19
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),6,Samsat Kenjeran,False,Two-way Stop,Outbound,Samsat Kenjeran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),7,SMP Negeri 15,False,Two-way Stop,Outbound,SMP Negeri 15,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),8,Kedinding Lor,False,Two-way Stop,Outbound,Kedinding Bus Stop,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),9,Ponpes Assalafi Al Fithrah,False,Two-way Stop,Outbound,Pondok Pesantren Assalafi Al Fithrah,Paired with Kedinding Lor Kemuning
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),10,Platuk Donomulyo,False,Two-way Stop,Outbound,Platuk Donomulyo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),11,Dukuh Bulak Banteng,False,Two-way Stop,Outbound,Pangkalan Bulak Banteng Lor,Paired with SD Al Ichsan
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),12,Kedung Mangu Timur,False,Two-way Stop,Outbound,Kedung Mangu Timur,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),13,Kedung Mangu,False,Two-way Stop,Outbound,Kedung Mangu,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),14,Tenggumung Baru,False,Two-way Stop,Outbound,Tenggumung Baru,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),15,Sidotopo Wetan,False,Two-way Stop,Outbound,Sidotopo Wetan,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),16,Dipo Gerbong Sidotopo,False,Two-way Stop,Outbound,Dipo Gerbong Sidotopo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),17,Pasar Lasa Sidotopo,False,Two-way Stop,Outbound,Pasar Lasa Sidotopo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),18,RSUD dr. Mohamad Soewandhie,False,Transit Stop,Outbound,RSUD Dr. Mohamad Soewandhi,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),19,Tambak Segaran,False,Two-way Stop,Outbound,Tambak Segaran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),20,Alun-Alun Rangkah,False,Two-way Stop,Outbound,Rangkah A,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),21,Karang Empat Besar,False,Transit Stop,Outbound,Karang Empat Besar,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),22,SWK Kapas Krampung,False,Transit Stop,Outbound,SWK Kapas Krampung,Paired with Ploso; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),23,SDN Pacar Kembang 1,False,Transit Stop,Outbound,SDN Pacar Kembang 1,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),24,Jagiran,False,Two-way Stop,Outbound,Jagiran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),25,Sawentar,False,Two-way Stop,Outbound,Sawentar,Paired with SMK Bina Insani
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),26,SDN Pacarkeling V,False,Two-way Stop,Outbound,SDN Pacarkeling,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),27,Tapak Siring,False,One-way Stop,Outbound,Simpang Gerbong - Tapak Siring,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),28,Balai Yasa Gubeng,False,One-way Stop,Outbound,Balai Yasa Gubeng,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),29,Kidal,False,One-way Stop,Outbound,Kidal,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),30,Petojo,False,One-way Stop,Outbound,Petojo,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),31,SMA Negeri 4,False,Transit Stop,Outbound,SMA Negeri 4,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),32,SMP Negeri 29,False,Transit Stop,Outbound,SMP Negeri 29,Paired with Stasiun Gubeng Baru; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),33,Banda B,False,Transit Stop,Outbound,Halte Banda B,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),34,Ruko Gubeng,False,Transit Stop,Outbound,Halte Ruko Gubeng B,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),35,Sumatera,False,Transit Stop,Outbound,Sumatera,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),36,Monkasel,False,Transit Stop,Outbound,Monkasel,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),37,Pemuda RRI,False,Transit Stop,Outbound,Pemuda,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),38,Yos Sudarso,False,Transit Stop,Outbound,Yos Sudarso,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),39,Balaikota A,False,Transit Stop,Outbound,Balai Kota A,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),40,SMA Negeri 1,False,Two-way Stop,Outbound,SMA Negeri 1,Paired with SMA Negeri 2
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),41,GSJA Eben Haezer,False,Transit Stop,Outbound,GSJA Eben Haezer,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),42,Ngemplak,False,Transit Stop,Outbound,Ngemplak,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),43,Kantor Dinas Pendidikan,False,Transit Stop,Outbound,Dispendik Jatim,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),44,Genteng Kali,False,Transit Stop,Outbound,Genteng Kali,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),45,Cak Durasim,False,Transit Stop,Outbound,Cak Durasim,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),46,MPP Siola,False,Transit Stop,Outbound,MPP Siola,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),47,Blauran,False,Transit Stop,Outbound,Blauran,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),48,Pirngadi,False,Transit Stop,Outbound,Pirngadi,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),49,Museum Dr. Soetomo,False,One-way Stop,Outbound,Museum Dr. Soetomo,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),50,Pasar Turi,False,One-way Stop,Outbound,Pasar Turi,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Outbound (Terminal Bulak -> Pasar Turi Baru),51,Pasar Turi Baru,True,Terminus,Outbound,Pasar Turi Baru,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),52,Pasar Turi Baru,True,Terminus,Inbound,Pasar Turi Baru,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),53,Kramat Gantung,False,One-way Stop,Inbound,Kramat Gantung,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),54,MPP Siola,False,Transit Stop,Inbound,MPP Siola,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),55,Cak Durasim,False,Transit Stop,Inbound,Cak Durasim,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),56,Genteng Kali,False,Transit Stop,Inbound,Genteng Kali,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),57,Kecilung,False,One-way Stop,Inbound,Kecilung,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),58,SMA Negeri 2,False,Two-way Stop,Inbound,SMA Negeri 2,Paired with SMA Negeri 1
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),59,Slamet,False,One-way Stop,Inbound,Halte Grand city,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),60,Sumatera,False,Transit Stop,Inbound,Sumatera,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),61,Ruko Gubeng,False,Transit Stop,Inbound,Halte Ruko Gubeng B,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),62,Banda B,False,Transit Stop,Inbound,Halte Banda B,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),63,Stasiun Gubeng Baru,False,Transit Stop,Inbound,Stasiun Gubeng Baru,Train station; paired with SMP Negeri 29
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),64,Residen Sudirman,False,One-way Stop,Inbound,Simpang Residen Sudirman - Tapak Siring,Satu arah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),65,SDN Pacarkeling V,False,Two-way Stop,Inbound,SDN Pacarkeling B,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),66,SMK Bina Insani,False,Two-way Stop,Inbound,SMK Bina Insani,Paired with Sawentar
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),67,Jagiran,False,Two-way Stop,Inbound,Jagiran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),68,Ploso,False,Transit Stop,Inbound,Ploso,Paired with SWK Kapas Krampung
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),69,Karang Empat Besar,False,Transit Stop,Inbound,Karang Empat Besar,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),70,Alun-Alun Rangkah,False,Two-way Stop,Inbound,Rangkah B,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),71,Tambak Segaran,False,Two-way Stop,Inbound,Tambak Segaran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),72,RSUD dr. Mohamad Soewandhie,False,Transit Stop,Inbound,RSUD Dr. Mohamad Soewandhi,Halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),73,GRHA Adyatma,False,Transit Stop,Inbound,GRHA Adyatma,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),74,Kenjeran IV,False,Transit Stop,Inbound,Kenjeran IV,Satu arah; halte integrasi
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),75,Pasar Lasa Sidotopo,False,Two-way Stop,Inbound,Pasar Lasa Sidotopo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),76,Dipo Gerbong Sidotopo,False,Two-way Stop,Inbound,Dipo Gerbong Sidotopo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),77,Sidotopo Wetan,False,Two-way Stop,Inbound,Sidotopo Wetan,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),78,Tenggumung Baru,False,Two-way Stop,Inbound,Tenggumung Baru,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),79,Kedung Mangu,False,Two-way Stop,Inbound,Kedung Mangu,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),80,Kedung Mangu Timur,False,Two-way Stop,Inbound,Kedung Mangu Timur,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),81,SD Al Ichsan,False,Two-way Stop,Inbound,SD Al Ichsan Surabaya,Paired with Dukuh Bulak Banteng
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),82,Platuk Donomulyo,False,Two-way Stop,Inbound,Platuk Donomulyo,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),83,Kedinding Lor Kemuning,False,Two-way Stop,Inbound,Kedinding Lor Kemuning,Paired with Ponpes Assalafi Al Fithrah
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),84,Kedinding Lor,False,Two-way Stop,Inbound,Kedinding Bus Stop,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),85,SMP Negeri 15,False,Two-way Stop,Inbound,SMP Negeri 15,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),86,Samsat Kenjeran,False,Two-way Stop,Inbound,Samsat Kenjeran,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),87,SMA Negeri 19,False,Two-way Stop,Inbound,SMA Negeri 19,Paired with Pasar Nambangan
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),88,Nambangan,False,Two-way Stop,Inbound,Nambangan,
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),89,Nambangan Perak,False,Two-way Stop,Inbound,Nambangan Perak,Paired with Kantor Kelurahan Kedung Cowek
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),90,Cumpat,False,Transit Stop,Inbound,Cumpat,Paired with Puskesmas Pembantu Kenjeran
+Feeder Wirawiri,14,Terminal Bulak - Pasar Turi Baru p.p.,Return (Pasar Turi Baru -> Terminal Bulak),91,Terminal Bulak,True,Terminus,Inbound,Terminal Bulak,
