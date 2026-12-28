@@ -590,7 +590,7 @@ function writeRoutePages(routes) {
       pageUrl: route.absoluteUrl,
       assetBase: "../../",
       isHomepage: false,
-      logoHref: "../../index.html",
+      logoHref: "../../",
       logoLabel: "Kembali ke beranda",
       route,
       prevRoute: routes[index - 1] || null,
